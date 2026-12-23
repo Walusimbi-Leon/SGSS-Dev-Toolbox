@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://donate-to-sgss.pages.dev/"><strong>Donate / Support Development</strong></a> &bull;
   <a href="https://discord.gg/sRdgEJmDwp"><strong>Join Discord</strong></a> &bull;
-  <a href="https://github.com/English-Hub1/SGSS-Dev-Toolbox/releases"><strong>Download EXE Installer</strong></a>
+  <a href="https://github.com/Walusimbi-Leon/SGSS-Dev-Toolbox/releases"><strong>Download EXE Installer</strong></a>
 </p>
 
 ## Features
@@ -25,7 +25,7 @@
 
 ## Installation
 
-Download the latest `SGSS-Dev-Toolbox-Version-*.exe` installer from the [Releases](https://github.com/English-Hub1/SGSS-Dev-Toolbox/releases) page and run it.
+Download the latest `SGSS-Dev-Toolbox-Version-*.exe` installer from the [Releases](https://github.com/Walusimbi-Leon/SGSS-Dev-Toolbox/releases) page and run it.
 
 ## Building from Source
 
